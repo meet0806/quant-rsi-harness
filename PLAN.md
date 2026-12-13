@@ -4,6 +4,8 @@
 
 **Status** Proposed for discussion. Nothing here commits the project to a model provider, dataset subscription, language or framework.
 
+The first milestone is the [benchmark design](BENCHMARK.md). The [12-case pilot](PILOT.md) includes a small momentum reconstruction. The longer replication described below is a follow-up study after the pilot.
+
 ## The first question
 
 Can an agent improve a reusable research procedure after an error, then apply the improved procedure to a different study at the same cost?
@@ -17,7 +19,7 @@ Reconstruct the US monthly momentum factor from the six published, value-weighte
 - **Question.** Does the reconstructed series match the provider's monthly Mom series to the precision of the published files?
 - **Inputs.** Use the same release of each file and a fixed historical range. Proposed development period is January 1990 through December 2019. Freeze the range before comparing values. The evaluator holds the reference series separately.
 - **Method.** Take the mean of the small and big high-prior-return portfolios and subtract the mean of the small and big low-prior-return portfolios. Keep the middle portfolios out of the spread. The underlying sort uses months 2 through 12 before the return month. The portfolio file already applies that convention.
-- **Evidence.** Supply the source and vintage, coverage table, units, date alignment, missing observations, full monthly differences, worst discrepancy and a plain-language explanation of any failure.
+- **Evidence.** The agent supplies the source and vintage, coverage table, units, date alignment, missing observations and reconstructed series. The evaluator compares against its private target and records all monthly differences and the worst discrepancy. A reviewer explains any failure after scoring.
 - **Limit.** This checks the calculation from published portfolios. It cannot verify how the provider selected securities, establish timing for every underlying observation or demonstrate a tradeable edge.
 
 For a second study, switch to value and size with their own input portfolios. Add an unrelated timing audit using a small synthetic dataset where reporting dates differ from the dates the numbers became public. Public examples are practice material. The evaluator must create distinct, unseen cases for the comparison.
@@ -61,8 +63,8 @@ Test the change on unrelated late releases and on correctly lagged examples. A c
 
 | Stage | Deliverable | Advance when |
 | --- | --- | --- |
-| 0. Design, current | Scope, sources, evaluation and open decisions | A human approves the study, cost ceiling and test policy, then explicitly authorizes implementation |
-| 1. Fixed reference | One independently checked reconstruction and labeled clean and flawed cases | A reviewer can reproduce the calculations and explain every difference |
+| 0. Design, current | Benchmark specification, pilot briefs, sources and open decisions | A human approves the pilot, cost ceiling and test policy, then explicitly authorizes implementation |
+| 1. Fixed reference | Independently checked answers for the 12 pilot cases | Reviewers agree on the calculations and can explain every difference |
 | 2. Fixed agent | A reproducible baseline with repeat runs and full cost accounting | Natural variation and common failure types are known |
 | 3. First improvement | One versioned change tested against the incumbent and equal-budget retry | The [promotion criteria](EVALUATION.md#when-to-adopt-a-change) are met, or the candidate is rejected with evidence |
 | 4. Transfer | A different data source and task family evaluated on fresh cases | Improvement survives a change in task and a later repeat |

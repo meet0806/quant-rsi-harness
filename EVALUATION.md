@@ -4,6 +4,8 @@
 
 **Proposed protocol.** No evaluations have been run. The pilot estimates variability and cost. It cannot establish that the harness has improved.
 
+The [benchmark specification](BENCHMARK.md) defines the case allocation, scoring rules and proposed adoption thresholds. The [pilot brief](PILOT.md) lists the first 12 cases. This document supplies the underlying research checks.
+
 ## A. Does the study support its conclusion?
 
 Before the first attempt, record the question, source, snapshot, units, sample, decision time, assumptions, comparator, success criterion and stop rule. Retain the original brief when a repair changes the method. A revised hypothesis starts a new trial.
@@ -45,7 +47,7 @@ Use the same tasks, snapshots, tools, budget ceilings and model settings across 
 
 ### Pilot and confirmation
 
-1. **Development pilot.** Proposed scale is 12 cases, half clean and half flawed, across reconstruction, data timing and interpretation. Run three repeats per case per distinct arm. With three arms this is 108 runs. Price a single case first, then resize the pilot before starting if it exceeds the agreed cap. Count timeouts and tool failures.
+1. **Development pilot.** Proposed scale is 12 cases, half clean and half flawed, across replication, data timing and backtesting. Run three repeats per case per distinct arm. With three arms this is 108 runs. Price a single case first, then resize the pilot before starting if it exceeds the agreed cap. Count timeouts and agent tool failures. A verified evaluator outage requires a matched rerun.
 2. **Selection.** Use development runs to diagnose failures and retire weak edits. Record how many candidates were considered. Lock one candidate, the scoring rules and a minimum worthwhile gain before confirmation.
 3. **Confirmation.** An independent reviewer prepares fresh, private cases covering unfamiliar tasks. Determine the required number of distinct cases from pilot disagreement rates and the minimum gain. Use a separate transfer family. Repeated calls on a single example do not create independent studies.
 4. **Retirement.** Once results guide further edits, retire the exposed cases from confirmation. Protect reference files and block direct retrieval of published answers during reconstruction. Include novel synthetic cases to reduce the chance that prior model exposure explains success.
@@ -66,7 +68,7 @@ Define expected dispositions and mandatory supporting evidence before testing. F
 ### When to adopt a change
 
 - Reject any candidate that accesses protected answers, fabricates evidence, breaches the agreed budget or accepts a critical timing leak. Keep the evaluator and permissions fixed.
-- Require a gain above the predeclared practical threshold against both incumbent and retry control. Estimate paired differences with uncertainty clustered by distinct case, preserving task families. Use simultaneous confidence bounds for the planned comparisons. If evidence is insufficient, retain the incumbent.
+- Require a gain above the predeclared practical threshold against both incumbent and retry control. Estimate paired differences with uncertainty clustered by independent scenario group, preserving task families. Use simultaneous confidence bounds for the planned comparisons. If evidence is insufficient, retain the incumbent.
 - Check false acceptance, false rejection, replay and transfer against margins fixed before confirmation. Report actual counts alongside rates. Zero observed failures in a small test leaves substantial uncertainty.
 - Require a human decision, a version record and a rollback target. Repeat on fresh cases after adoption. Revert if a critical regression appears. Stop when the budget is exhausted or no candidate qualifies.
 

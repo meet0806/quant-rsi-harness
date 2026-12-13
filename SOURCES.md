@@ -35,6 +35,17 @@ Reading notes prepared 13 December 2026. These are primary papers, author resour
 | [Open Source Asset Pricing](https://www.openassetpricing.com/) and [release notes](https://www.openassetpricing.com/data/) | Explore a second source of published signals and test portfolio returns. Compare definitions and coverage before comparing results. | Replications can share underlying data. Verify individual signal coverage, release dates and usage terms before choosing a study. |
 | [Microsoft Qlib](https://github.com/microsoft/qlib) | Candidate for later experiment management, point-in-time storage and backtesting. | Framework features cannot certify the quality or availability dates of the source data. Evaluate against a transparent reference calculation before adoption. |
 
+## Benchmark design references
+
+These resources informed the [benchmark proposal](BENCHMARK.md). The task counts, pilot examples and adoption thresholds are original proposals. No external datasets, tasks or software have been imported.
+
+| Reference | Design choice | Boundary |
+| --- | --- | --- |
+| [QF-Bench](https://github.com/QF-Bench/QuantitativeFinance-Bench) and [task directory](https://github.com/QF-Bench/QuantitativeFinance-Bench/tree/main/tasks) | Give the agent a quantitative deliverable with independently verifiable outputs. | The repository identifies a CC BY-NC 4.0 license. Design original cases and review terms before any reuse. |
+| [Flex-RSI](https://github.com/flex-rsi/rsi-bench) | Keep splits, grading and budget control outside the agent's editable workflow. | Add our own comparison on unfamiliar quant tasks after freezing the learned procedure. |
+| [AlphaBench](https://github.com/Yeashu/AlphaBench) | Log all trials and reserve data for a separate strategy assessment. | Hidden market performance is a later research question. It contributes no points to this pilot. |
+| [Quant-Arena](https://arxiv.org/abs/2610.30113) | Freeze a strategy before exposing a later period and account for trading costs. | Evidence from one market and one period has limited scope. |
+
 ## Questions the literature leaves open
 
 1. Can a change learned on an equity factor reconstruction catch a timing error in an unfamiliar dataset?

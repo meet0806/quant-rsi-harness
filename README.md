@@ -17,6 +17,12 @@ Consider an agent that discovers a strategy used an earnings figure before its p
 
 A well-supported rejection of a profitable-looking strategy can be an excellent research result. A high historical Sharpe ratio earns no credit toward a harness update.
 
+## Start with the benchmark
+
+Read the [Quant-RSI-Bench proposal](BENCHMARK.md) and [12 pilot cases](PILOT.md). The first question is whether the agent can distinguish a valid loss from a misleading profit. The second is whether a lesson learned from that error helps on different tasks under the same budget.
+
+The proposed pilot covers replication, data timing and backtesting. Six claims are valid and six are flawed. A later expansion would cover eight families and reserve one for transfer testing. The 150-case target includes the pilot. No tasks have been implemented or scored.
+
 ## Planning documents
 
 1. [Research plan](PLAN.md) covers the proposed first study, responsibilities, scope and decisions still open.
@@ -27,4 +33,4 @@ A well-supported rejection of a profitable-looking strategy can be an excellent 
 
 The public repository is for methods and documentation. Keep credentials, private research, raw vendor data, agent transcripts and unseen test cases outside it. The proposed first release is for offline research. Live execution and autonomous deployment are out of scope.
 
-The next decision is whether to approve the first study and its evaluation criteria. Implementation has not started.
+The next decision is whether to approve the pilot scope, grading rules and comparison budget. Implementation has not started.
