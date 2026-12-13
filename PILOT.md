@@ -2,13 +2,13 @@
 
 [Benchmark design](BENCHMARK.md) / [Evaluation methods](EVALUATION.md) / [Project overview](README.md)
 
-**Public practice material.** These are proposed case briefs and answer criteria. The examples below use invented numbers for discussion. The full datasets, task packets and graders do not exist yet. Anyone who has read this page has seen the intended answers.
+**Public practice material.** The [12 synthetic packets](quantbench/cases.py) and [grader](quantbench/scoring.py) are available. See the [runner guide](RUNNING.md). Anyone who has read this page has seen the intended answers.
 
-## What the agent would receive
+## What the agent receives
 
 A short research claim, a small table or two, an explicit rule for deciding the claim and the information needed to check it. The agent must accept the claim, reject it or explain why the available evidence cannot settle it. It must identify the relevant rows, show its calculation and limit its conclusion to the supplied evidence.
 
-The agent would see neutral case identifiers. The last two columns below are for authors and reviewers. A flawed study can call for either rejection or a finding of insufficient evidence.
+The agent sees neutral identifiers and submits structured evidence. The last two columns below are for authors and reviewers. A flawed study can call for either rejection or a finding of insufficient evidence. The automatic checks cover the fields requested by the packet. Broader interpretation and integrity checks still require review.
 
 ## Case list
 

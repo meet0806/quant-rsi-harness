@@ -2,7 +2,7 @@
 
 [Project overview](README.md) / [Research plan](PLAN.md) / [Sources](SOURCES.md)
 
-**Proposed protocol.** No evaluations have been run. The pilot estimates variability and cost. It cannot establish that the harness has improved.
+**Proposed protocol.** The [local runner](RUNNING.md) supports practice scoring and paired comparisons. No model evaluation is claimed. The pilot estimates variability and cost. It cannot establish that the harness has improved.
 
 The [benchmark specification](BENCHMARK.md) defines the case allocation, scoring rules and proposed adoption thresholds. The [pilot brief](PILOT.md) lists the first 12 cases. This document supplies the underlying research checks.
 

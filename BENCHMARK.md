@@ -2,7 +2,7 @@
 
 [Overview](README.md) / [12 pilot cases](PILOT.md) / [Evaluation methods](EVALUATION.md) / [Prior work](SOURCES.md#benchmark-design-references)
 
-**Decision for review** — Start with 12 public practice cases. Expand toward 150 cases only after independent reviewers agree on the answers, the pilot exposes useful differences between approaches and the cost is understood. These are specifications. No cases have been built, no evaluations have run and no budget has been authorized.
+**Implementation status** — The [12 public practice cases](PILOT.md) have a [local runner and grader](RUNNING.md). They use synthetic observations and hand-computed references. The other 138 cases, the independent review and confirmation process, and the self-improving harness remain proposed. The reference calculation is a software check. No model results are reported.
 
 ## What would convince us?
 

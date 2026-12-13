@@ -2,7 +2,7 @@
 
 [Project overview](README.md) / [Evaluation protocol](EVALUATION.md) / [Sources](SOURCES.md)
 
-**Status** Proposed for discussion. Nothing here commits the project to a model provider, dataset subscription, language or framework.
+**Status** The Python [practice pilot](RUNNING.md) is runnable. Reference checks are automated. Human review and model trials remain pending. The harness design below remains a proposal.
 
 The first milestone is the [benchmark design](BENCHMARK.md). The [12-case pilot](PILOT.md) includes a small momentum reconstruction. The longer replication described below is a follow-up study after the pilot.
 
@@ -76,8 +76,8 @@ This replays research decisions. Simulating future market returns is outside its
 
 | Stage | Deliverable | Advance when |
 | --- | --- | --- |
-| 0. Design, current | Benchmark specification, pilot briefs, sources and open decisions | A human approves the pilot, cost ceiling and test policy, then explicitly authorizes implementation |
-| 1. Fixed reference | Independently checked answers for the 12 pilot cases | Reviewers agree on the calculations and can explain every difference |
+| 0. Design | Benchmark specification, pilot briefs, sources and open decisions | Pilot scope is defined |
+| 1. Fixed reference, current | Independently checked answers for the 12 pilot cases | Reviewers agree on the calculations and can explain every difference |
 | 2. Fixed agent | A reproducible baseline with repeat runs and full cost accounting | Natural variation and common failure types are known |
 | 3. First improvement | One versioned change tested against the incumbent and equal-budget retry | The [promotion criteria](EVALUATION.md#when-to-adopt-a-change) are met, or the candidate is rejected with evidence |
 | 4. Transfer | A different data source and task family evaluated on fresh cases | Improvement survives a change in task and a later repeat |
@@ -85,7 +85,7 @@ This replays research decisions. Simulating future market returns is outside its
 
 Defer multi-agent debate, a vector database, broad parameter searches, training model weights and a dashboard until a measured bottleneck warrants each one. Broker connectivity and live trading would require a separate project decision.
 
-## Decisions before implementation
+## Decisions before model evaluation
 
 | Decision | Working proposal | What could change it |
 | --- | --- | --- |
@@ -94,6 +94,6 @@ Defer multi-agent debate, a vector database, broad parameter searches, training 
 | Model and tools | A single fixed model with a small set of research tools and independent numeric checks | A measured limitation of the baseline |
 | Review | Human approval for any persistent harness change | Revisit after measuring false approvals and regressions |
 | Cost | Start with one paired pilot and cap total spend, time and attempts | Owner must set a numerical ceiling before paid runs |
-| Public scope | Publish planning documents only for now | Choose licensing and what can be released before sharing implementation or data |
+| Public scope | Publish the practice software and synthetic cases | Choose licensing and review terms before sharing external data |
 
-No paid access, data downloads, experiments or implementation are part of this planning phase.
+No paid services or external data are required for the practice software.
