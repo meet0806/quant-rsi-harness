@@ -51,6 +51,19 @@ A study treats fiscal quarter-end as the day earnings became observable. The res
 
 Test the change on unrelated late releases and on correctly lagged examples. A candidate that flags every join fails the clean cases. A useful lesson states when the check applies, why it matters and what evidence would justify removing it.
 
+### Dream-RSI experiment
+
+After the pilot, test whether the agent can learn **which research check to run next** from previous investigations. This adapts [Dream-RSI](SOURCES.md#dream-rsi-and-the-choice-of-the-next-experiment) to the improvement loop. The first pilot still uses the same 12 cases and scoring rules.
+
+For example, an agent investigating an unusually strong factor could check reporting delays, test turnover costs or refine the factor. If earlier investigations recorded those alternatives from the same starting point, replay can test whether checking publication dates first would have exposed a fatal timing error with fewer attempts.
+
+1. **Record development searches.** Retain each attempt's parent, information visible at that moment, chosen action, result, cost and evaluator version. Include failures. Wait until there are genuine alternatives to compare. A single sequence gives little evidence about other choices.
+2. **Replay candidate policies.** Reveal a recorded result only after the policy chooses the corresponding action from a matching state. Count requests for unseen branches as unsupported and report coverage. Never invent their outcomes. Collect missing evidence in fresh development runs.
+3. **Check the benefit on fresh tasks.** Freeze the chosen policy and compare it with fixed ordering and the equal-budget retry control. Hold the model, task inputs, grading and available tools constant. Report correct completions, critical misses, attempts to a correct verdict and total cost including policy search. A cheaper result alone cannot qualify a change under the current adoption rules.
+4. **Repeat with new evidence.** Add fresh development searches to the history. Compare learning from all compatible searches with learning from the latest round alone. Keep selection, final and transfer records outside the replay pool.
+
+This replays research decisions. Simulating future market returns is outside its scope.
+
 ## What to remember
 
 - **Study record.** Source, hypothesis, universe, data release, decision time, method, controls, changes, outcome and limitations.

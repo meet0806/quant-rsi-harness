@@ -14,6 +14,16 @@ Reading notes prepared 13 December 2026. These are primary papers, author resour
 
 ## How to improve the research process
 
+### Dream-RSI and the choice of the next experiment
+
+Tong Zheng, Xidong Wu, Zheng Zhang and colleagues, [*Dream-RSI: Recursive Self-Improvement through Evolving Worlds*](https://arxiv.org/abs/2609.14858), [paper v2, sections 2 and 3](https://arxiv.org/html/2609.14858v2#S3) and [Google Research repository](https://github.com/google-research/dream-rsi).
+
+The authors keep the discovery agent and evaluator fixed and change the policy that allocates attempts. Each completed search leaves a tree of experiments. During replay, a candidate policy sees only the part of the tree it has reached. It can try a different order, pursue a branch further, group attempts or stop earlier. The system tests the selected policy on fresh work, which adds another tree to the pool.
+
+The paper reports nine tasks across four domains. Its results motivate an experiment on research efficiency. They do not establish a benefit for quantitative finance. Replay can reveal a recorded outcome, but it cannot tell us the result of an experiment nobody ran. See the [proposed quant adaptation](PLAN.md#dream-rsi-experiment).
+
+### Related methods
+
 - [RRSI](https://arxiv.org/abs/2609.24972) examines how harness edits can specialize to the benchmark. Require a small proposed change, a reason it should transfer, a test on another task family and a way to revert it. Compare against the original baseline as well as the last accepted version.
 - [Harness²](https://arxiv.org/abs/2610.14224) distinguishes adapting to the task at hand from improving how the agent adapts in future. Keep local repairs separate from persistent changes. Prefer an independent numeric reference whenever one exists.
 - [R&D-Agent-Quant](https://arxiv.org/abs/2505.15155) and [Microsoft RD-Agent](https://github.com/microsoft/RD-Agent) connect hypotheses, experiments and subsequent proposals. Borrow the handoff between stages. Defer joint model and factor optimization because simultaneous changes obscure which intervention helped.

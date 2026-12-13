@@ -99,6 +99,10 @@ Use identical base models, input data, tool access, total per-case limits and ev
 
 One successful edit supports a claim about that edit. To demonstrate repeated self-improvement, show at least two successive agent-proposed changes that independently pass confirmation, together with the full history of unsuccessful cycles and cumulative cost. No trajectory is guaranteed.
 
+### Where Dream-RSI fits
+
+The [Dream-RSI experiment](PLAN.md#dream-rsi-experiment) is an optional way to choose a candidate after the pilot. Only practice histories may enter its replay pool. Offline replay scores earn no benchmark credit. The frozen policy must face fresh tasks under the same rules as any other change. This adds no cases or extra runs to the pilot.
+
 ### Proposed adoption criteria
 
 These values are discussion defaults. Lock them before looking at confirmation results.
